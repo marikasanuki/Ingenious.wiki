@@ -1,4 +1,4 @@
-# Component Organization 
+## Component Organization 
 
 * Root
     * App
@@ -16,4 +16,4 @@
 * `/login`
     * Returning user session form
 * `/tracks/:trackId`
-    * Tracks show page
+    * Individual track show page
