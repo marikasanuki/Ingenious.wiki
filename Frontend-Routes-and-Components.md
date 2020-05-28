@@ -1,13 +1,13 @@
 # Component Organization 
 
 * Root
-    * App
+    * `App`
         * Navbar
         * Main component
         * Footer
 
 
-# `App` – Frontend Routes
+## `App` – Frontend Routes
 
 * `/`
     * Tracks index page (CHARTS homepage)
