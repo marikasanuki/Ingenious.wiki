@@ -1,19 +1,19 @@
 # Component Organization 
 
 * Root
-    * `App`
+    * App
         * Navbar
         * Main component
         * Footer
 
 
-## `App` – Frontend Routes
+## App Routes
 
 * `/`
-    * Tracks index page (CHARTS homepage)
-* `/sign up`
+    * Tracks index page (Charts homepage)
+* `/signup`
     * New user session form
-* `/log in`
+* `/login`
     * Returning user session form
 * `/tracks/:trackId`
     * Tracks show page
